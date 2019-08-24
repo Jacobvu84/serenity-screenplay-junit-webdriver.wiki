@@ -3,7 +3,15 @@
 ### Các câu hỏi thường gặp
 
 **Hỏi: Học phí cho khoá học là bao nhiêu ?**
-> 419 USD 
+> Khóa 3: 419 USD ( Cho Mobile sử dụng mô hình screenplay)
+
+> Khóa 1: 299 USD ( Cho Web sử dụng mô hình Page Object)
+
+> Khóa 2: 359 USD ( Cho Web sử dụng mô hình Page screenplay)
+
+> Đối với các học viên cũ đã học khóa 1 thêm 10$ để nâng cấp lên khóa 2. Giảm 50% khóa cho mobile nếu đã tham gia khóa học web. Nếu học khóa 3 sẽ được free khóa 1 và 2. 
+
+> Học phí có thể có sự thay đổi tùy theo lượng kiến thức sẽ update trong giáo trình. 
 
 **Hỏi: Sau khi đóng tiền, Tôi có cơ hội được hoàn trả học phí không ?**
 > Có cơ hội nhận lại sau 2 tuần tham gia học vì bất cứ lý do gì ?
