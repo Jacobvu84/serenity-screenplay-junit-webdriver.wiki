@@ -7,7 +7,7 @@
 
 > Khóa 1: 299 USD ( Cho Web sử dụng mô hình Page Object)
 
-> Khóa 2: 359 USD ( Cho Web sử dụng mô hình Page screenplay)
+> Khóa 2: 349 USD ( Cho Web sử dụng mô hình Page screenplay)
 
 > Đối với các học viên cũ đã học khóa 1 thêm 10$ để nâng cấp lên khóa 2. Giảm 50% khóa cho mobile nếu đã tham gia khóa học web. Nếu học khóa 3 sẽ được free khóa 1 và 2. 
 
