@@ -10,7 +10,7 @@ Nhưng có thể họ đã vướng phải một số những quan niệm sai l�
 ## 1. Open source tools are not  free.
 Các công cụ như Selenium hay Appium đều là công cụ mã nguồn mở nghĩa là chúng ta không phải trả phí NHƯNG để thực hiện, duy trì và sử dụng một công cụ nguồn mở **KHÔNG phải là miễn phí**.
 
-Ví dụ. Selenium là một API cho trình duyệt web và bạn phải bọc (wrapper) nó bằng ngôn ngữ lập trình ( theo một design pattern nào đó), tích hợp nó với JUnit và sau đó lấy một thư viện khác để xuất báo cáo với các thông tin mà bạn muốn. Bạn đã phải biên dịch tất cả những thứ này và thiết lập và duy trì nó, và điều đó cần có thời gian.
+Ví dụ. Selenium là một API cho trình duyệt web và bạn phải bọc (**wrapper**) nó bằng ngôn ngữ lập trình ( theo một `design pattern` nào đó), tích hợp nó với JUnit và sau đó lấy một thư viện khác để xuất báo cáo với các thông tin mà bạn muốn. Bạn cần phải biên dịch tất cả những thứ này và thiết lập và duy trì nó, và điều đó cần có thời gian.
 
 Tự động hóa thử nghiệm không phải là một giải pháp plug-and-play, thiết lập và dùng luôn nó ư. Hmmm quên nó đi.
 
