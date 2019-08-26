@@ -3,7 +3,7 @@
 ## Tăng mức độ bao phủ thử nghiệm 
 Increase Test Coverage (from [link](https://www.testingexcellence.com/why-would-you-want-to-automate-a-test/))
 
-Đây là mong muốn nghe có vẻ rất hợp lý nhưng làm thế nào để xác định được mức độ bao mức là đủ 100% để cán mốc 100% đó. Giả sử chúng ta có 100 kịch bản test tự động, điều này có đảm bảo nó bảo phủ 100% những gì chúng ta muốn ?. Làm sao đo được bao nhiêu phần trăm mức độ bao phủ qua 100 kịch bản đó.
+Đây là mong muốn nghe có vẻ rất hợp lý nhưng làm thế nào để xác định được mức độ bao phủ là đủ 100% để cán mốc 100% đó. Giả sử chúng ta có 100 kịch bản test tự động, điều này có đảm bảo nó bảo phủ 100% những gì chúng ta muốn ?. Làm sao đo được bao nhiêu phần trăm mức độ bao phủ qua 100 kịch bản đó.
 
 Nếu bạn cho rằng cứ viết nhiều kịch bản hơn thì mức độ bao phủ sẽ lớn hơn và thử nghiệm với nhiều bộ dữ liệu hơn cho một tính năng nhất định nào đó và bạn có niềm tin rằng hệ thống sẽ hoạt động tốt như mong đợi.
 
