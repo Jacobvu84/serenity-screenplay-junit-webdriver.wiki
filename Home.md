@@ -14,7 +14,7 @@ Ví dụ. Selenium là một API cho trình duyệt web và bạn phải bọc (
 
 Tự động hóa thử nghiệm không phải là một giải pháp plug-and-play, thiết lập và dùng luôn nó ư. Hmmm quên nó đi.
 
-Bạn thấy gì không? Nó không khác mấy khi bạn build một software. Vấn đề cuả bạn là đang build một software in house để kiểm tra một software khác. Thậm trí nếu bạn phát triển nó đủ mạnh việc bán nó ra ngoài là hoàn toàn có thể. Bởi nó là thứ không hề phụ thuộc vào sản phẩm chính mà bạn đang phát triển. Test Automation hoàn toàn là một hoạt động hoàn toàn độc lập với ứng dụng của bạn.
+Bạn thấy gì không? Nó không khác mấy khi bạn build một software. Vấn đề cuả bạn là đang build một software in house để kiểm tra một software khác. Thậm trí nếu bạn phát triển nó đủ mạnh việc bán nó ra ngoài là hoàn toàn có thể. Bởi nó là thứ không hề phụ thuộc vào sản phẩm chính mà bạn đang phát triển. Test Automation là một hoạt động hoàn toàn độc lập với ứng dụng của bạn.
 
 Có bao giờ  bạn bắt đầu tạo ra một software với nhân lực cơ bản là những người còn thiếu kinh nghiệm lập trình.
 
