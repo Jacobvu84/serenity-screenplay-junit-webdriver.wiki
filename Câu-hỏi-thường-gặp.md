@@ -42,7 +42,7 @@ bởi chuyên gia hàng đầu trên thế giới về lĩnh vực tự động 
 > Bạn trả lời xem giá học phí đó "đắt" hay "rẻ" ?
 
 **Hỏi: Tôi muốn học nhưng không đủ tiền trả luôn một lúc. Tôi có thể trả góp không?**
-> Tôi tạo khoá dựa trên tinh thần truyền lại kiến thức sau 10 năm đi làm là chính. Nếu bạn có mong muốn và đam mê học thật sự, tôi hoàn toàn tạo điều kiện để bạn trả góp hàng tháng. Đợt đầu bạn chỉ cần đọc số tiền tối thiểu 2 triệu. Trong 3 hoặc 4 tháng tiếp theo bạn sẽ gửi số còn lại với tổng số tiền là 10 triệu.
+> Tôi tạo khoá dựa trên tinh thần truyền lại kiến thức sau 10 năm đi làm là chính. Nếu bạn có mong muốn và đam mê học thật sự, tôi hoàn toàn tạo điều kiện để bạn trả góp hàng tháng. Với điều khoản này tôi chỉ mong muốn tạo điều kiện cho các bạn có hoàn cảnh khó khăn.
 
 **Hỏi: Có yêu cầu đầu vào cho khoá học không ?**
 > Có. Bạn nên có kinh nghiệm về programming. Đặc biệt là với java.
