@@ -9,7 +9,7 @@
 
 > Khóa 2: 349 USD ( Cho Web sử dụng mô hình Page screenplay)
 
-> Đối với các học viên cũ đã học khóa 1 thêm 10$ để nâng cấp lên khóa 2. Giảm 50% khóa cho mobile nếu đã tham gia khóa học web. Nếu học khóa 3 sẽ được free khóa 1 và 2. 
+> Đối với các học viên cũ (tham gia trước tháng 9 năm 2019) chỉ thêm 10$ để nâng cấp lên khóa 2. Giảm 50% khóa cho mobile nếu đã tham gia khóa học web. Nếu học khóa 3 sẽ được free khóa 1 và 2. 
 
 > Học phí có thể có sự thay đổi tùy theo lượng kiến thức sẽ update trong giáo trình. 
 
@@ -30,7 +30,8 @@
 
 ```
 Để chứng minh rằng khoá học không phải là sự 
-chắp vá hay lắp ghép từ cái cóp nhặt không rõ nguồn gốc trên internet 
+chắp vá hay lắp ghép từ cái cóp nhặt 
+không rõ nguồn gốc trên internet 
 mà được thiết kế một cách có tổ chức, khoa học 
 bởi chuyên gia hàng đầu trên thế giới về lĩnh vực tự động hoá.
 ```
