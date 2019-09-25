@@ -4,6 +4,7 @@
 
 **Hỏi: Học phí cho khoá học là bao nhiêu ?**
 > Khóa cho Mobile : 419 USD
+
 > Khóa cho Web: 349 USD
 
 > Giảm 50% khóa cho mobile nếu đã tham gia khóa học web. Nếu học khóa 3 sẽ được free khóa 2. 
