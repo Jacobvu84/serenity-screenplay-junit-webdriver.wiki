@@ -7,7 +7,7 @@
 
 > Khóa cho Web: 349 USD
 
-> Giảm 50% khóa cho mobile nếu đã tham gia khóa học web. Nếu học khóa 3 sẽ được free khóa 2. 
+> Giảm 50% khóa cho mobile nếu đã tham gia khóa học web. Nếu học khóa Mobile sẽ được free khóa Web. 
 
 > Học phí có thể có sự thay đổi tùy theo lượng kiến thức sẽ update trong giáo trình. 
 
