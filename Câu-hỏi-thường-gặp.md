@@ -3,13 +3,10 @@
 ### Các câu hỏi thường gặp
 
 **Hỏi: Học phí cho khoá học là bao nhiêu ?**
-> Khóa 3: 419 USD ( Cho Mobile sử dụng mô hình screenplay)
+> Khóa cho Mobile : 419 USD
+> Khóa cho Web: 349 USD
 
-> Khóa 1: 299 USD ( Cho Web sử dụng mô hình Page Object)
-
-> Khóa 2: 349 USD ( Cho Web sử dụng mô hình Page screenplay)
-
-> Đối với các học viên cũ (tham gia trước tháng 9 năm 2019) chỉ thêm 10$ để nâng cấp lên khóa 2. Giảm 50% khóa cho mobile nếu đã tham gia khóa học web. Nếu học khóa 3 sẽ được free khóa 1 và 2. 
+> Giảm 50% khóa cho mobile nếu đã tham gia khóa học web. Nếu học khóa 3 sẽ được free khóa 2. 
 
 > Học phí có thể có sự thay đổi tùy theo lượng kiến thức sẽ update trong giáo trình. 
 
@@ -26,9 +23,11 @@
 
 > Giáo trình và công cụ cũng đc mua lại từ các chuyên gia nước ngoài với giá gấp 6, 7 lần học phí của một học viên. Tổng chi phí để build khoá học quanh quanh  1600 EURO. ( 1800 USD) 
 
+> ĐIỀU QUAN TRỌNG TẠO NÊN SỰ KHÁC BIỆT LÀ KHOÁ HỌC KHÔNG BAO GIỜ KẾT THÚC CHO TỚI KHI BẠN CÒN HỌC.
+
 **[Một trong những chứng từ thanh toán cho sự đầu tư cho khoá học ](https://drive.google.com/file/d/1EACbupHpSreCSF483RKhxt68zEapwDYL/view?usp=sharing)**
 
-```
+```plain
 Để chứng minh rằng khoá học không phải là sự 
 chắp vá hay lắp ghép từ cái cóp nhặt 
 không rõ nguồn gốc trên internet 
@@ -39,8 +38,6 @@ bởi chuyên gia hàng đầu trên thế giới về lĩnh vực tự động 
 > Bạn có thể mua trực tiếp khoá học tại đây http://serenitydojo.teachable.com/ nhưng nó sẽ hoàn toàn bằng English và không có chuyện bạn trao đổi trực tiếp với owner của nó như cách mà bạn tương tác với tôi trong khoá học. Bạn chỉ được xem như xem trên youtube. Gần như các video không được thiết kế cho người bắt đầu.
 
 >Tôi thiết kế cho phù hợp với khả năng của học viên, rất chi tiết và 100% Việt Ngữ.
-
-> Bạn trả lời xem giá học phí đó "đắt" hay "rẻ" ?
 
 **Hỏi: Tôi muốn học nhưng không đủ tiền trả luôn một lúc. Tôi có thể trả góp không?**
 > Với điều khoản này tôi chỉ mong muốn tạo điều kiện cho các bạn có hoàn cảnh khó khăn. Chỉ áp dụng cho các bạn lương dưới 9 triệu.
@@ -73,7 +70,7 @@ bởi chuyên gia hàng đầu trên thế giới về lĩnh vực tự động 
 > Đây là khoá học online 1-1 nên phụ thuộc vào thời gian sắp xếp giữa người. Thông thường là vào thời gian 7h - 9h các buổi tối hoặc thứ 7, chủ nhật. Thời gian không cố định, sẽ có sự thay đổi tuỳ thuộc vào tình hình 2 bên. HỌc viên đăng ký trước lịch học với thầy 
 
 **Hỏi: Có học offline gặp mặt trực tiếp với thầy được không ?**
-> Được nhưng chỉ áp dụng với các bạn trong khu vực Hồ Chí Minh. Địa chỉ học diễn ra tại 130 Cách Mạng Tháng 8, Phường 5, Quận 3.
+> Được nhưng chỉ áp dụng với các bạn trong khu vực Hồ Chí Minh. Địa chỉ học diễn ra tại Quận 3.
 
 **Hỏi: Học online thì học như thế nào và khi nào bắt đầu ?**
 > Ngay sau khi học viên đóng học phí có thể bắt đầu ngay. Học viên sẽ được cung cấp video hướng dẫn từ A - Z. Sau đó trao đổi lại với thầy hoặc nhóm học trên room. Nếu sau khi trao đổi vẫn không giải quyết được vấn đề, thầy sẽ remote vào máy tính để phân tích nguyên nhân và đưa bài học cho học viên.
