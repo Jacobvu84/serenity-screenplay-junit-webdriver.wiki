@@ -80,10 +80,6 @@ bởi chuyên gia hàng đầu trên thế giới về lĩnh vực tự động 
 
 > Thầy không trực tiếp tham gia "support" theo kiểu làm hộ. Tuỳ vào tình hình mỗi học viên có thể được support kiểu này không quá 1h mỗi tuần. Nếu nhiều hơn sẽ tính phí dịch vụ với giá 500K/h 
 
-**Hỏi: Công ty đang có chiến lược triển khai auto. Thầy có training on job không ?**
-> Có. Vừa dạy vừa làm ngày trên dự án thực tế của công ty. Với mức học phí mỗi tháng bằng lương của học viên. Tối thiểu 2 tháng.
-
-
 **Hỏi: Làm sao nộp học phí?**
 ```
 Thông tin chuyển khoản học phí
