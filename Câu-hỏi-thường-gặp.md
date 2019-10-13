@@ -40,11 +40,6 @@ bởi chuyên gia hàng đầu trên thế giới về lĩnh vực tự động 
 
 >Tôi thiết kế cho phù hợp với khả năng của học viên, rất chi tiết và 100% Việt Ngữ.
 
-**Hỏi: Tôi muốn học nhưng không đủ tiền trả luôn một lúc. Tôi có thể trả góp không?**
-> Với điều khoản này tôi chỉ mong muốn tạo điều kiện cho các bạn có hoàn cảnh khó khăn. Chỉ áp dụng cho các bạn lương dưới 9 triệu.
-
-> Thời gian trả góp không quá 2 tháng.
-
 **Hỏi: Có yêu cầu đầu vào cho khoá học không ?**
 > Có. Bạn nên có kinh nghiệm về programming. Đặc biệt là với java.
 
