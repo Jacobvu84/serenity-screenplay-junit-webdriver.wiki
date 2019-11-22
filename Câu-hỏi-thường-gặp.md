@@ -5,11 +5,9 @@
 **Hỏi: Học phí cho khoá học là bao nhiêu ?**
 > Khóa cho Mobile : 419 USD
 
-> Khóa cho Web: 349 USD
+> Khóa cho Web (Screenplay-junit): 349 USD
 
-> Giảm 50% khóa cho mobile nếu đã tham gia khóa học web. Nếu học khóa Mobile sẽ được free khóa Web. 
-
-> Học phí có thể có sự thay đổi tùy theo lượng kiến thức sẽ update trong giáo trình. 
+> Khóa cho Web (Page Object pattern): 300 USD
 
 **Hỏi: Sau khi đóng tiền, Tôi có cơ hội được hoàn trả học phí không ?**
 > Có cơ hội nhận lại sau 2 tuần tham gia học vì bất cứ lý do gì ?
