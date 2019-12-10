@@ -9,9 +9,6 @@
 
 > Khóa cho Web (Page Object pattern): 300 USD
 
-**Hỏi: Sau khi đóng tiền, Tôi có cơ hội được hoàn trả học phí không ?**
-> Có cơ hội nhận lại sau 2 tuần tham gia học vì bất cứ lý do gì ?
-
 **Hỏi: Có chương trình khuyến mãi hay giảm giá không ?**
 > Chắc chắn không? Để đảm bảo sự công bằng với các thành viên đã đăng ký học trước đây nên sẽ không có bất cứ sự giảm giá hay khuyến mại nào.
 
