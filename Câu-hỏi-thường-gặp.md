@@ -31,10 +31,6 @@ mà được thiết kế một cách có tổ chức, khoa học
 bởi chuyên gia hàng đầu trên thế giới về lĩnh vực tự động hoá.
 ```
 
-> Bạn có thể mua trực tiếp khoá học tại đây http://serenitydojo.teachable.com/ nhưng nó sẽ hoàn toàn bằng English và không có chuyện bạn trao đổi trực tiếp với owner của nó như cách mà bạn tương tác với tôi trong khoá học. Bạn chỉ được xem như xem trên youtube. Gần như các video không được thiết kế cho người bắt đầu.
-
->Tôi thiết kế cho phù hợp với khả năng của học viên, rất chi tiết và 100% Việt Ngữ.
-
 **Hỏi: Có yêu cầu đầu vào cho khoá học không ?**
 > Có. Bạn nên có kinh nghiệm về programming. Đặc biệt là với java.
 
